@@ -13,6 +13,7 @@ listing:
       - projects/euler.qmd
       - projects/mtvfl.qmd
       - projects/ecology.qmd
+      - projects/cosmology.qmd
     type: grid
     grid-columns: 4
     fields: [image, title]
@@ -86,12 +87,12 @@ The current open questions: certification beyond a single witnessing coordinate,
 ```{=html}
 <div class="section-byline">
   <span>Filed under <em>Application</em></span>
-  <span>Climate &middot; fluid mechanics &middot; geophysics &middot; ecology &middot; finance</span>
+  <span>Climate &middot; fluid mechanics &middot; geophysics &middot; ecology &middot; cosmology &middot; finance</span>
 </div>
 <p class="section-kicker">A domain expert, a dataset, and the question of whether there is structure in it.</p>
 ```
 
-Applications are where the theorems get tested, on data that is unrepentantly high-dimensional but suspected, often correctly, of living on something simpler. Recent collaborations have hunted monsoon onsets and the topology of the polar vortex, recovered the geometry of a subduction zone from earthquake hypocenters, and located thresholds in plant communities across a Superfund contamination gradient. The longest-running is in a two-phase flow laboratory at Montana Tech, where the Euler characteristic has become an instrument: it gave churn flow a mathematical definition and corrected a classical flow-regime map.
+Applications are where the theorems get tested, on data that is unrepentantly high-dimensional but suspected, often correctly, of living on something simpler. Recent collaborations have hunted monsoon onsets and the topology of the polar vortex, recovered the geometry of a subduction zone from earthquake hypocenters, and located thresholds in plant communities across a Superfund contamination gradient. The longest-running is in a two-phase flow laboratory at Montana Tech, where the Euler characteristic has become an instrument: it gave churn flow a mathematical definition and corrected a classical flow-regime map. The newest, with [Gary Shiu](projects/cosmology.html), carries multiparameter persistence to cosmology: whether halo mass, used as a second filtration parameter, can tell primordial non-Gaussianity apart from the cosmological parameters.
 
 A working assumption: every applied problem starts with a domain expert pointing at a dataset and asking, *is there structure in here?* The topologist's contribution is to make that question precise enough to admit a theorem, and the descriptor (a persistence diagram, an Euler characteristic surface, a Reeb graph) general enough to be plugged into a downstream classifier without further apology.
 
@@ -102,7 +103,7 @@ A working assumption: every applied problem starts with a domain expert pointing
   <span>Filed under <em>Projects</em></span>
   <span>Theorems, then guarantees, then data</span>
 </div>
-<p class="section-kicker">Seven projects across the three movements.</p>
+<p class="section-kicker">Eight projects across the three movements.</p>
 ```
 
 Each project is a corner of the broader program. Click a card for collaborators, papers, and the longer description.

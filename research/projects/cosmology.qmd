@@ -1,0 +1,71 @@
+---
+pagetitle: "Topology of the Cosmic Web · Sushovan Majhi"
+title: "Topology of the Cosmic Web"
+subtitle: "Halo mass as a second persistence parameter, and what survives when cosmology is left free."
+image: ../images/plate-cosmology.svg
+toc: false
+page-layout: full
+---
+
+```{=html}
+<header class="masthead page">
+  <div class="kicker">Research &middot; Plate VIII</div>
+  <div class="pub-title">Topology of the Cosmic Web</div>
+  <div class="edition">
+    <span>Primordial non-Gaussianity &middot; halo mass &middot; multiparameter persistence</span>
+    <span>Marginalized, out of sample</span>
+    <span>Updated MMXXVI</span>
+  </div>
+</header>
+
+<figure class="plate-spread">
+  <img src="../images/plate-cosmology-wide.svg" alt="Left: halos along cosmic-web filaments, sized by mass, the heaviest ringed at a common scale. Right: a grid of scale against mass threshold; a single mass bin reads one row, the joint summary reads the whole grid." />
+  <figcaption><b>Two ways to use halo mass</b>&mdash;as a cut that selects one sample, read one row at a time; or as a second filtration parameter alongside scale, read as a whole.</figcaption>
+</figure>
+
+<div class="lede">
+  <div class="pull-quote">
+    &ldquo;A summary that constrains a parameter at fixed cosmology has not yet shown that it can tell that parameter apart from cosmology.&rdquo;
+  </div>
+  <p>Local-type primordial non-Gaussianity, written f<sub>NL</sub>, is one of the few observable handles on the physics of inflation, and the next generation of galaxy surveys is built in part to measure it. Persistent homology of the halo distribution has been shown to carry information on f<sub>NL</sub> at scales of order ten megaparsecs, complementary to the scale-dependent bias that lives in the longest modes.</p>
+  <p>The <a href="https://arxiv.org/abs/2512.09852">most recent work</a> in that line, by Gary Shiu and collaborators, asked how that information depends on halo mass, analyzing mass bins one at a time, and found that once the matter density and the amplitude of fluctuations are varied together with f<sub>NL</sub>, no summary it tested separates the two. This project asks what happens when halo mass is used not to select a sample but as a <em>second filtration parameter</em> alongside scale: persistence computed at several mass thresholds at once, read as slices of a mass&ndash;scale bifiltration.</p>
+  <p>The question is the one the <a href="landmark.html">landmark framework</a> was built for. Its multiparameter embedding carries a two-sided distortion bound, its inference theory says where in the birth&ndash;persistence plane two populations of diagrams differ, and here every constraint is measured marginalized over cosmology and out of sample, with distribution-free intervals, so that noisy numerical derivatives cannot flatter it.</p>
+</div>
+```
+
+## Papers
+
+```{=html}
+<div class="section-byline">
+  <span>Filed under <em>Application &middot; Cosmology</em></span>
+  <span>Simulated halo catalogs</span>
+</div>
+<p class="section-kicker">Separating the early universe from the late one.</p>
+```
+
+1. [**Halo Mass as a Second Persistence Parameter: Separating Primordial Non-Gaussianity from Cosmology.** With Pramita Bagchi, Atish Mitra, and Gary Shiu. In preparation.]{.in-prep}
+
+## Collaborators
+
+```{=html}
+<div class="section-byline">
+  <span>Filed under <em>Co-authors</em></span>
+  <span>Three present</span>
+</div>
+<p class="section-kicker">A physicist, a statistician, and a topologist, on the same catalogs.</p>
+```
+
+```{=html}
+<div class="roster-head">Present</div>
+```
+
+- [Gary Shiu]{.collab}, *Physics, University of Wisconsin&ndash;Madison*
+- [Pramita Bagchi]{.collab}, *Biostatistics and Bioinformatics, George Washington University*
+- [Atish Mitra]{.collab}, *Montana Technological University*
+
+```{=html}
+<aside class="colophon" style="margin-top: 3rem;">
+  <span class="monogram">&#10086;</span>
+  <p>Back to the <a href="../">research overview</a>, or read about <a href="landmark.html">certified topological learning</a>, whose multiparameter embedding and inference theory this project puts to work, and the other field applications, <a href="mtvfl.html">multiphase flow at the Montana Tech loop</a> and <a href="ecology.html">community thresholds in restoration ecology</a>.</p>
+</aside>
+```
