@@ -43,7 +43,7 @@ page-layout: full
 <p class="section-kicker">Separating the early universe from the late one.</p>
 ```
 
-1. [**Halo Mass as a Second Persistence Parameter: Separating Primordial Non-Gaussianity from Cosmology.** With Pramita Bagchi, Atish Mitra, and Gary Shiu. In preparation.]{.in-prep}
+1. [**Persistent Homology and Halo Mass: Primordial Non-Gaussianity When the Cosmology Is Free.** With Pramita Bagchi, Atish Mitra, and Gary Shiu. In preparation.]{.in-prep}
 
 ## Collaborators
 
