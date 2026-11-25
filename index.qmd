@@ -484,10 +484,10 @@ pip install akriti
   <span>The George Washington University</span>
   <span>2025&ndash;26</span>
 </div>
-<p class="section-kicker">Three, between Washington and Sikkim.</p>
+<p class="section-kicker">Five, between Washington, Sikkim and Butte.</p>
 ```
 
-Three students between GWU and NIT Sikkim, with eight more who have moved on. Each has been issued a corner of the program&mdash;kernels, descriptors, reconstruction, dynamics&mdash;and instructed to send dispatches.
+Five students between GWU, NIT Sikkim and Montana Tech, with eight more who have moved on. Each has been issued a corner of the program&mdash;kernels, descriptors, reconstruction, dynamics&mdash;and instructed to send dispatches.
 
 ```{=html}
 <!-- student ad hidden during the 2026 application cycle (SM, 2026-09-19); restore by removing this comment wrapper
@@ -532,6 +532,12 @@ Three students between GWU and NIT Sikkim, with eight more who have moved on. Ea
     <span class="r-affil">B.S. Computer Science, GWU</span>
     <span class="r-topic"><a href="https://akriti.io">Akriti: statistical inference for topological data analysis.</a></span>
   </li>
+  <li>
+    <span class="r-name">Joe Opitz and Adam Moser</span>
+    <span class="r-affil">Montana Tech</span>
+    <span class="r-topic"><a href="research/projects/euler.html">Topological data analysis for finance.</a></span>
+    <span class="r-meta">With Atish&nbsp;Mitra.</span>
+  </li>
 </ul>
 
 <h4>Past mentees</h4>
@@ -556,9 +562,9 @@ Three students between GWU and NIT Sikkim, with eight more who have moved on. Ea
   </li>
   <li>
     <span class="r-name">Jacob Sriraman</span>
-    <span class="r-affil">Montana State University</span>
+    <span class="r-affil">Montana Tech</span>
     <span class="r-topic"><a href="research/projects/euler.html">Topology of the polar vortex.</a></span>
-    <span class="r-meta">Now a master's student at Montana State.</span>
+    <span class="r-meta">Now a Ph.D. student at Montana State.</span>
   </li>
   <li>
     <span class="r-name">Mauricio Montes</span>
@@ -684,6 +690,11 @@ Editorial, program-committee, and organizing work for the applied geometry and t
     <span class="r-topic">Track T (theory) of the 43rd International Symposium on Computational Geometry, the field&rsquo;s principal symposium, at CG Week 2027.</span>
   </li>
   <li>
+    <span class="r-name">Track organizer</span>
+    <span class="r-affil">STDC 60 &middot; Ohio State &middot; March 2027</span>
+    <span class="r-topic">Applied Topology and Topological Data Analysis track of the <a href="https://stdc60.org/">60th Spring Topology and Dynamics Conference</a>, one of the oldest continually running topology meetings, with Atish Mitra and Tom Needham.</span>
+  </li>
+  <li>
     <span class="r-name">Chair, Undergraduate Curriculum Committee</span>
     <span class="r-affil">GWU Data Science &middot; 2025&ndash;present</span>
   </li>
@@ -704,7 +715,7 @@ Editorial, program-committee, and organizing work for the applied geometry and t
   <li>
     <span class="r-name">Journal &amp; conference reviewer</span>
     <span class="r-affil">FoCM &middot; SIMODS &middot; DCG &middot; JACT &middot; SoCG &middot; others</span>
-    <span class="r-topic">Journals: <em>Foundations of Computational Mathematics</em>, <em>SIAM Journal on Mathematics of Data Science</em>, <em>Discrete &amp; Computational Geometry</em>, the <em>Journal of Applied and Computational Topology</em>, <em>Foundations of Data Science</em>, <em>Experimental Mathematics</em>, the <em>International Journal of Computational Geometry and Applications</em>. Conferences: SoCG, EuroCG, ATMCS, WADS, and others.</span>
+    <span class="r-topic">Journals: <em>Foundations of Computational Mathematics</em>, <em>SIAM Journal on Mathematics of Data Science</em>, <em>Discrete &amp; Computational Geometry</em>, the <em>Journal of Applied and Computational Topology</em>, <em>Foundations of Data Science</em>, the <em>International Journal of Computational Geometry and Applications</em>. Conferences: SoCG, EuroCG, ATMCS, WADS, and others.</span>
   </li>
 </ul>
 ```

@@ -1,3 +1,27 @@
+- title: "Asymptotic Dimension of Persistence Modules of Bounded Presentation"
+  categories: [Applied Topology, Topological Data Analysis]
+  year: 2026
+  image: /research/images/plate-kernels.svg
+  with: Atish Mitra and Žiga Virk
+  links:
+    arxiv: https://arxiv.org/abs/2611.16965
+
+- title: "Coarse Embeddings Beyond Doubling: Persistence Diagrams and Multiparameter Modules"
+  categories: [Applied Topology, Topological Data Analysis]
+  year: 2026
+  image: /research/images/plate-kernels.svg
+  with: Atish Mitra and Žiga Virk
+  links:
+    arxiv: https://arxiv.org/abs/2611.12866
+
+- title: "Mixup Barcodes for Topology-Aware Financial Decision Making"
+  categories: [Statistical Finance, Topological Data Analysis]
+  year: 2026
+  image: /research/images/plate-dynamics.svg
+  with: Buddha Nath Sharma, Joe Opitz, Adam Moser, Sayam Palrecha, and Atish Mitra
+  links:
+    arxiv: https://arxiv.org/abs/2610.12396
+
 - title: "Where Do Two Populations of Persistence Diagrams Differ? Calibrated Local Inference at a Fixed Budget"
   categories: [Statistical Inference, Topological Data Analysis]
   year: 2026
@@ -80,7 +104,7 @@
   journal: "Chaos: An Interdisciplinary Journal of Nonlinear Science"
   
 
-- title: "Topological Characterization of Churn Flow and Unsupervised Correction to the Wu Flow-Regime Map in Small-Diameter Vertical Pipes"
+- title: "Unsupervised Topological Characterization of Slug, Churn and Annular Flow in Small-Diameter Vertical Pipes Using Euler Characteristic Surfaces"
   categories: [Topological Data Analysis, Machine Learning, Fluid Mechanics]
   year: 2026
   image: /research/images/wu.png
