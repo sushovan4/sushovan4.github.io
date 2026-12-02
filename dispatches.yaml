@@ -15,6 +15,13 @@
 #   link_url —the URL the title links to
 #   after    —text after the title (optional)
 
+- place: From the press
+  date: 2026-12-01
+  before: A new preprint,
+  link_text: "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness"
+  link_url: https://arxiv.org/abs/2612.02301
+  after: ", with Vitaliy Kurlin and Carola Wenk&mdash;a polynomial-time relaxation and an approximation scheme for a distance that is NP-hard to compute, and a proof that the hardness arrives early, even for plane graphs that are only unions of paths."
+
 - place: Pullman
   date: 2026-10-17
   before: A new collaboration with Bala Krishnamoorthy and George Filholm at Washington State,
