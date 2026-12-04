@@ -1,3 +1,11 @@
+- title: "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference"
+  categories: [Applied Topology, Statistical Inference, Topological Data Analysis]
+  year: 2026
+  image: /research/images/plate-kernels.svg
+  with: Pramita Bagchi, Atish Mitra, Gary Shiu, and Žiga Virk
+  links:
+    arxiv: https://arxiv.org/abs/2612.06154
+
 - title: "Approximating the Geometric Graph Distance: A Metric Relaxation, an Approximation Scheme, and Hardness"
   categories: [Computational Geometry, Pattern Matching]
   year: 2026
