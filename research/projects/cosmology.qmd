@@ -43,6 +43,8 @@ page-layout: full
 <p class="section-kicker">Separating the early universe from the late one.</p>
 ```
 
+1. **TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference.** With Pramita Bagchi, Atish Mitra, Gary Shiu, and &Zcaron;iga Virk. Preprint, 2026. [arXiv](https://arxiv.org/abs/2612.06154).\
+   [Linear embeddings that read the birth&ndash;death plane through local windows, coarse and uniform for every p-Wasserstein distance, tried on halo catalogs, where the windows also show where in the plane two populations differ.]{.synopsis}
 1. [**Persistent Homology and Halo Mass: Primordial Non-Gaussianity When the Cosmology Is Free.** With Pramita Bagchi, Atish Mitra, and Gary Shiu. In preparation.]{.in-prep}
 
 ## Collaborators
@@ -50,9 +52,9 @@ page-layout: full
 ```{=html}
 <div class="section-byline">
   <span>Filed under <em>Co-authors</em></span>
-  <span>Three present</span>
+  <span>Four present</span>
 </div>
-<p class="section-kicker">A physicist, a statistician, and a topologist, on the same catalogs.</p>
+<p class="section-kicker">A physicist, a statistician, and two topologists, on the same catalogs.</p>
 ```
 
 ```{=html}
@@ -62,6 +64,7 @@ page-layout: full
 - [Gary Shiu]{.collab}, *Physics, University of Wisconsin&ndash;Madison*
 - [Pramita Bagchi]{.collab}, *Biostatistics and Bioinformatics, George Washington University*
 - [Atish Mitra]{.collab}, *Montana Technological University*
+- [&Zcaron;iga Virk]{.collab}, *University of Ljubljana*
 
 ```{=html}
 <aside class="colophon" style="margin-top: 3rem;">
