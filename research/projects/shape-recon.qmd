@@ -15,7 +15,7 @@ page-layout: full
   <div class="pub-title">Shape Reconstruction</div>
   <div class="edition">
     <span>Vietoris&ndash;Rips, &Ccaron;ech, alpha &middot; manifolds and metric graphs</span>
-    <span>Nine collaborators</span>
+    <span>Ten collaborators</span>
     <span>Updated MMXXVI</span>
   </div>
 </header>
@@ -65,8 +65,10 @@ Latschev's theorem promises that a dense enough sample of a closed Riemannian ma
 
 For a sample in Euclidean space, the *shadow* of its Vietoris&ndash;Rips complex is the union of the convex hulls of its simplices: the complex projected back into the ambient space. A line of work begun with Brittany Fasy, Rafal Komendarczyk, and Carola Wenk asks when the shadow, rather than the abstract complex, already carries the topology of the space sampled&mdash;and what it recovers in the limit.
 
-1. [**Vietoris&ndash;Rips Shadow for Graph Reconstruction in $\mathbb{R}^N$.** With Atish Mitra. In preparation.\
-   [Carrying the shadow beyond the plane.]{.synopsis}]{.in-prep}
+1. **Homeomorphic Reconstruction of Embedded Graphs from Hausdorff-Close Samples.** With Pramita Bagchi and Atish Mitra. Preprint, 2026. [Zenodo](https://doi.org/10.5281/zenodo.24877242).\
+   [From a sample merely close to the graph, a 1-complex homeomorphic to it, realized in the shadow, with Hausdorff bounds and minimax sample sizes.]{.synopsis}
+1. **Shadows of Vietoris&ndash;Rips Complexes in $\mathbb{R}^N$ and Geometric Reconstruction of Embedded Graphs.** With Atish Mitra. Preprint, 2026. [Zenodo](https://doi.org/10.5281/zenodo.24846560).\
+   [The shadow carried beyond the plane: in every dimension, a geometric reconstruction when the edges turn slowly and are straight near sharp vertices.]{.synopsis}
 1. **Vietoris&ndash;Rips Shadow for Euclidean Graph Reconstruction.** With Rafal Komendarczyk and Atish Mitra. *Journal of Applied and Computational Topology*, 2026. [DOI](https://doi.org/10.1007/s41468-026-00242-2) &middot; [arXiv](https://arxiv.org/abs/2506.01603).
 1. **The Shadow of Vietoris&ndash;Rips Complexes in Limits.** With Kazuhiro Kawamura and Atish Mitra. Under review at *Foundations of Computational Mathematics*. [arXiv](https://arxiv.org/abs/2601.01359).
 1. **On the Reconstruction of Geodesic Subspaces of $\mathbb{R}^N$.** With Brittany Terese Fasy, Rafal Komendarczyk, and Carola Wenk. *International Journal of Computational Geometry &amp; Applications*, 2022. [DOI](https://doi.org/10.1142/S0218195922500066) &middot; [arXiv](https://arxiv.org/abs/1810.10144).
@@ -100,7 +102,7 @@ Earthquake hypocenters are a noisy sample of something with shape: the slab of o
 ```{=html}
 <div class="section-byline">
   <span>Filed under <em>Co-authors</em></span>
-  <span>Two present, seven past</span>
+  <span>Three present, seven past</span>
 </div>
 <p class="section-kicker">A standing collaboration with Montana Tech and Tsukuba.</p>
 ```
@@ -111,6 +113,7 @@ Earthquake hypocenters are a noisy sample of something with shape: the slab of o
 
 - [Atish Mitra]{.collab}, *Montana Technological University*
 - [Kazuhiro Kawamura]{.collab}, *University of Tsukuba*
+- [Pramita Bagchi]{.collab}, *The George Washington University*
 
 ```{=html}
 <div class="roster-head">Past</div>

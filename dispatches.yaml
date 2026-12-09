@@ -16,6 +16,13 @@
 #   after    —text after the title (optional)
 
 - place: From the press
+  date: 2026-12-05
+  before: "Two new preprints on Zenodo, both with Atish Mitra:"
+  link_text: 'Shadows of Vietoris&ndash;Rips Complexes in $\mathbb{R}^N$ and Geometric Reconstruction of Embedded Graphs'
+  link_url: https://doi.org/10.5281/zenodo.24846560
+  after: ", which takes the shadow out of the plane and finds it a geometric reconstruction of an embedded graph in every dimension, provided the edges turn slowly and run straight near sharp vertices; and, with Pramita Bagchi as well, [*Homeomorphic Reconstruction of Embedded Graphs from Hausdorff-Close Samples*](https://doi.org/10.5281/zenodo.24877242), which asks only that the sample lie close to the graph and returns the graph itself, up to homeomorphism, together with the sample size no method can do without."
+
+- place: From the press
   date: 2026-12-03
   before: A new preprint,
   link_text: "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference"

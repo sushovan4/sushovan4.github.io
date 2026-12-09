@@ -1,3 +1,19 @@
+- title: "Homeomorphic Reconstruction of Embedded Graphs from Hausdorff-Close Samples"
+  categories: [Graph Reconstruction, Computational Geometry]
+  year: 2026
+  image: /research/images/plate-shape.svg
+  with: Pramita Bagchi and Atish Mitra
+  links:
+    zenodo: https://doi.org/10.5281/zenodo.24877242
+
+- title: 'Shadows of Vietoris--Rips Complexes in $\mathbb{R}^N$ and Geometric Reconstruction of Embedded Graphs'
+  categories: [Applied Topology, Graph Reconstruction]
+  year: 2026
+  image: /research/images/shadow.png
+  with: Atish Mitra
+  links:
+    zenodo: https://doi.org/10.5281/zenodo.24846560
+
 - title: "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference"
   categories: [Applied Topology, Statistical Inference, Topological Data Analysis]
   year: 2026
