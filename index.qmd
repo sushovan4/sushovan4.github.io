@@ -645,6 +645,11 @@ A pedagogy that runs from foundations to topological methods: foundations of dat
 ```{=html}
 <ul class="roster-list">
   <li>
+    <span class="r-name">Lance College AI/ML Workshop</span>
+    <span class="r-affil">Workshop &middot; Montana Tech &middot; December 2026, with Atish Mitra</span>
+    <span class="r-topic"><a href="https://www.smajhi.com/mtech-ml/">Course site</a> &middot; two hands-on sessions: classification and model evaluation, then logistic regression and decision trees.</span>
+  </li>
+  <li>
     <span class="r-name">Topological Data Analysis</span>
     <span class="r-affil">Graduate &middot; NIT Sikkim &middot; Fall 2023</span>
     <span class="r-topic"><a href="https://github.com/sushovan4/TDA">Course materials</a></span>
