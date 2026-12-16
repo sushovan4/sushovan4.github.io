@@ -15,6 +15,13 @@
 #   link_url —the URL the title links to
 #   after    —text after the title (optional)
 
+- place: Foggy Bottom
+  date: 2026-12-16
+  before: Good news for
+  link_text: akriti
+  link_url: https://akriti.io
+  after: "&mdash;the open-source library for statistical inference in topological data analysis, which is among the winners of GW's third annual Open Source Project Awards. The credit belongs to its student developers: Edward Bae, the undergraduate developer who led the submission, and Alexander Silberman, a master's student in data science. Placements are announced at the ceremony in January."
+
 - place: From the press
   date: 2026-12-05
   before: "Two new preprints on Zenodo, both with Atish Mitra:"
