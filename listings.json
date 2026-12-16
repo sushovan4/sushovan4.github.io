@@ -1,7 +1,29 @@
 [
   {
-    "listing": "/research/publications/index.html",
-    "items": []
+    "listing": "/research/index.html",
+    "items": [
+      "/research/projects/shape-recon.html",
+      "/research/projects/distances.html",
+      "/research/projects/landmark.html",
+      "/research/projects/networks.html",
+      "/research/projects/euler.html",
+      "/research/projects/mtvfl.html",
+      "/research/projects/ecology.html",
+      "/research/projects/cosmology.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/research/projects/shape-recon.html",
+      "/research/projects/distances.html",
+      "/research/projects/landmark.html",
+      "/research/projects/networks.html",
+      "/research/projects/euler.html",
+      "/research/projects/mtvfl.html",
+      "/research/projects/ecology.html",
+      "/research/projects/cosmology.html"
+    ]
   },
   {
     "listing": "/tutorials/index.html",
@@ -24,29 +46,7 @@
     "items": []
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/research/projects/shape-recon.html",
-      "/research/projects/distances.html",
-      "/research/projects/landmark.html",
-      "/research/projects/networks.html",
-      "/research/projects/euler.html",
-      "/research/projects/mtvfl.html",
-      "/research/projects/ecology.html",
-      "/research/projects/cosmology.html"
-    ]
-  },
-  {
-    "listing": "/research/index.html",
-    "items": [
-      "/research/projects/shape-recon.html",
-      "/research/projects/distances.html",
-      "/research/projects/landmark.html",
-      "/research/projects/networks.html",
-      "/research/projects/euler.html",
-      "/research/projects/mtvfl.html",
-      "/research/projects/ecology.html",
-      "/research/projects/cosmology.html"
-    ]
+    "listing": "/research/publications/index.html",
+    "items": []
   }
 ]
